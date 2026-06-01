@@ -1,0 +1,1 @@
+{"filename": "builds\\cb37ed54b605c6941ecc50745d49de80f30766a10549fb1e15383c834ea99bee.zip", "runtime": "python3.12", "artifacts_dir": "builds", "build_plan": [[["zip", "resource\\src\\lambda-function1.py", null]]], "quiet": "true"}
