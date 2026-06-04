@@ -1,9 +1,9 @@
 provider "aws" {
   alias  = "primary"
-  region = "us-east-1"
+  region = var.primary_region
 }
 
 provider "aws" {
   alias  = "secondary"
-  region = "us-west-2"
+  region = var.secondary_region
 }

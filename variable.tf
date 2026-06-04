@@ -11,3 +11,11 @@ variable "secondary_region" {
   default     = "us-west-2"
 
 }
+
+variable "environment" {
+  type = string
+}
+
+variable "resource_tags" {
+  type = map(string)
+}
